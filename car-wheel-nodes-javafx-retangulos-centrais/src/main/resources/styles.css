@@ -1,0 +1,26 @@
+.root-view {
+    -fx-background-color: linear-gradient(to bottom right, #f8f8f7, #e5e5e2);
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+.header { -fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #202020; }
+.control-panel { -fx-background-color: rgba(255,255,255,0.96); -fx-border-color: #c9c9c5; -fx-border-width: 0 1px 0 0; -fx-pref-width: 335px; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.13), 18, 0.2, 3, 0); }
+.panel-title { -fx-font-size: 21px; -fx-font-weight: bold; -fx-text-fill: #252525; }
+.control-panel .label { -fx-text-fill: #66645f; }
+.text-field, .combo-box, .list-view { -fx-background-color: #ffffff; -fx-background-radius: 9px; -fx-border-radius: 9px; -fx-border-color: #c8c8c3; -fx-text-fill: #272727; -fx-prompt-text-fill: #aaa9a4; }
+.text-field { -fx-padding: 8px 10px; }
+.text-field:focused, .combo-box:focused { -fx-border-color: #77756e; -fx-border-width: 2px; -fx-effect: dropshadow(gaussian, rgba(70,70,70,0.2), 10, 0.25, 0, 1); }
+.combo-box .list-cell { -fx-background-color: #ffffff; -fx-text-fill: #272727; }
+.primary-button { -fx-background-color: linear-gradient(to bottom, #42413e, #1e1e1d); -fx-text-fill: #ffffff; -fx-font-weight: bold; -fx-background-radius: 9px; -fx-padding: 10px 14px; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 11, 0.25, 0, 3); }
+.primary-button:hover { -fx-background-color: linear-gradient(to bottom, #5c5a55, #2c2b29); }
+.secondary-button { -fx-background-color: linear-gradient(to bottom, #ffffff, #e5e5e1); -fx-border-color: #b9b9b4; -fx-border-radius: 9px; -fx-text-fill: #3b3a37; -fx-background-radius: 9px; -fx-padding: 8px 11px; }
+.secondary-button:hover { -fx-background-color: #dcdcd7; -fx-border-color: #77756e; }
+.danger-button { -fx-background-color: #f7f1f0; -fx-border-color: #c7aaa5; -fx-border-radius: 9px; -fx-background-radius: 9px; -fx-text-fill: #8b3f35; -fx-padding: 8px 11px; }
+.danger-button:hover { -fx-background-color: #ead7d3; -fx-border-color: #9d6259; }
+.list-view { -fx-padding: 6px; -fx-background-color: #fafaf9; }
+.list-cell { -fx-background-color: transparent; -fx-padding: 3px 2px; }
+.vehicle-card { -fx-background-color: linear-gradient(to right, #ffffff, #eeeeeb); -fx-border-color: #d0d0ca; -fx-border-radius: 8px; -fx-background-radius: 8px; -fx-padding: 9px; -fx-text-fill: #42413d; -fx-font-size: 11px; }
+.vehicle-card:selected { -fx-background-color: #deded8; -fx-border-color: #85837b; -fx-text-fill: #171717; }
+.circuit-panel { -fx-background-color: transparent; }
+.wheel-title { -fx-fill: #78766f; -fx-font-size: 13px; -fx-font-weight: bold; }
+.node-label { -fx-background-color: linear-gradient(to bottom, #ffffff, #e6e6e2); -fx-border-color: #9e9d96; -fx-border-radius: 9px; -fx-background-radius: 9px; -fx-padding: 7px 9px; -fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #292929; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.18), 9, 0.2, 0, 2); }
+.connection-label { -fx-background-color: linear-gradient(to bottom, #ffffff, #deded9); -fx-border-color: #85837b; -fx-border-width: 1.5px; -fx-border-radius: 9px; -fx-background-radius: 9px; -fx-padding: 8px 12px; -fx-font-size: 12px; -fx-font-weight: bold; -fx-text-fill: #252525; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.24), 11, 0.22, 0, 3); }
